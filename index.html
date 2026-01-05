@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hand Blaster</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="ui">
+    <header>
+      <h1>Hand Blaster</h1>
+      <p>Apunta con el índice, pellizca con pulgar + índice para disparar. Se necesita webcam.</p>
+    </header>
+    <div class="hud">
+      <div class="stat">Puntuación: <span id="score">0</span></div>
+      <div class="stat">Objetivos activos: <span id="target-count">0</span></div>
+    </div>
+    <div class="controls">
+      <button id="start-btn">Iniciar</button>
+      <button id="reset-btn" disabled>Reiniciar</button>
+    </div>
+  </div>
+
+  <canvas id="game"></canvas>
+  <video id="camera" autoplay playsinline muted></video>
+  <div id="overlay" class="hidden">Cargando modelo de mano...</div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
